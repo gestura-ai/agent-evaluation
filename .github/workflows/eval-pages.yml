@@ -314,7 +314,7 @@ jobs:
           case "$family" in
             claude-code)
               echo "=== pre-flight: claude-code ==="
-              if timeout 60 claude --dangerously-skip-permissions -p \
+              if timeout 60 claude --bare --permission-mode dontAsk -p \
                    "Reply with the single word: OK" 2>&1; then
                 echo "claude-code: pre-flight OK"
                 ok=1

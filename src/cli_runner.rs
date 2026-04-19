@@ -461,6 +461,22 @@ impl CliEvalRunner {
             cmd.env("XDG_CACHE_HOME", invocation_dir.join(".cache"));
             cmd.env("XDG_DATA_HOME", invocation_dir.join(".local/share"));
             cmd.env("XDG_CONFIG_HOME", invocation_dir.join(".config"));
+
+            // Write opencode permission config for non-shell profiles.
+            // opencode reads $XDG_CONFIG_HOME/opencode/opencode.json and
+            // respects "bash":"deny" to block shell tool execution.
+            // Without this, --dangerously-skip-permissions auto-approves
+            // cargo/npm/curl calls that can block in kernel D-state on CI.
+            // Other agents (claude, gestura, codex) ignore this file.
+            if !cfg.permissions.shell_enabled {
+                let oc_dir = invocation_dir.join(".config").join("opencode");
+                if std::fs::create_dir_all(&oc_dir).is_ok() {
+                    let _ = std::fs::write(
+                        oc_dir.join("opencode.json"),
+                        r#"{"permission":{"bash":"deny"}}"#,
+                    );
+                }
+            }
         }
 
         // Own process group so a timeout kill reaches grandchildren (e.g. opencode
