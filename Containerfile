@@ -133,7 +133,7 @@ FROM debian:bookworm-slim AS runtime
 LABEL org.opencontainers.image.title="agent-eval" \
     org.opencontainers.image.description="Gestura multi-agent evaluation harness" \
     org.opencontainers.image.source="https://github.com/gestura-ai/gestura-app" \
-    org.opencontainers.image.licenses="LicenseRef-Gestura-Prosperity-1.0"
+    org.opencontainers.image.licenses="LicenseRef-Gestura-Prosperity-1.1"
 
 # ── System packages ───────────────────────────────────────────────────────────
 RUN apt-get update && apt-get install -y --no-install-recommends \
