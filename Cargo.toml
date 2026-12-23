@@ -2,7 +2,7 @@
 name = "agent-evaluation"
 version = "0.2.11"
 edition = "2024"
-license = "LicenseRef-Gestura-Prosperity-1.1"
+license = "Apache-2.0"
 authors = ["Gestura AI LLC <dev@gestura.ai>"]
 description = "Evaluation harness — standardised scenarios run against the agentic CLI utilities."
 

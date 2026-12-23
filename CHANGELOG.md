@@ -14,6 +14,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
+- The license is now Apache 2.0, in place of the Gestura Prosperity Software License 1.1
 - Clean up env vars that cause agent misbehavior
 - Create an empty working directory for each subprocess
 - Remove the tree kill from the Ok path (main process exited normally)

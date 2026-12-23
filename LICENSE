@@ -1,281 +1,202 @@
-Gestura Prosperity Software License 1.1 (GPSL-1.1)
-====================================================
 
-SPDX-License-Identifier: LicenseRef-Gestura-Prosperity-1.1
-Copyright (c) 2026 Gestura AI LLC
-Source Code: https://github.com/gestura-ai/agent-evaluation
+                                 Apache License
+                           Version 2.0, January 2004
+                        http://www.apache.org/licenses/
 
-Derived from the Prosperity Public License 3.0.0, with revenue-sharing,
-definitions, termination, audit, and trademark provisions added or revised.
+   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION
 
---------------------------------------------------------------------------------
-1. PURPOSE
---------------------------------------------------------------------------------
+   1. Definitions.
 
-This license allows you to use and share this software for noncommercial
-purposes for free, to use it commercially for free below the revenue threshold
-in Section 7.4, and requires a revenue contribution for larger commercial
-operations to sustain ongoing development. This software is source-available;
-this is not an open-source license as defined by the Open Source Initiative.
+      "License" shall mean the terms and conditions for use, reproduction,
+      and distribution as defined by Sections 1 through 9 of this document.
 
---------------------------------------------------------------------------------
-2. DEFINITIONS
---------------------------------------------------------------------------------
+      "Licensor" shall mean the copyright owner or entity authorized by
+      the copyright owner that is granting the License.
 
-"Licensor" means Gestura AI LLC, a Delaware limited liability company.
+      "Legal Entity" shall mean the union of the acting entity and all
+      other entities that control, are controlled by, or are under common
+      control with that entity. For the purposes of this definition,
+      "control" means (i) the power, direct or indirect, to cause the
+      direction or management of such entity, whether by contract or
+      otherwise, or (ii) ownership of fifty percent (50%) or more of the
+      outstanding shares, or (iii) beneficial ownership of such entity.
 
-"Software" means the software this license is distributed with, in source or
-compiled form, including any portion of it and any modification of it.
+      "You" (or "Your") shall mean an individual or Legal Entity
+      exercising permissions granted by this License.
 
-"You" and "Your" mean the individual or legal entity exercising rights under
-this license, together with all Affiliates.
+      "Source" form shall mean the preferred form for making modifications,
+      including but not limited to software source code, documentation
+      source, and configuration files.
 
-"Affiliate" means any entity that controls, is controlled by, or is under
-common control with You, where "control" means ownership of more than fifty
-percent (50%) of voting interests or the power to direct management.
+      "Object" form shall mean any form resulting from mechanical
+      transformation or translation of a Source form, including but
+      not limited to compiled object code, generated documentation,
+      and conversions to other media types.
 
-"Use" means anything you do with the Software requiring one of the license
-grants in Sections 4 or 5, including copying, running, modifying,
-distributing, offering as a service, and embedding in a product.
+      "Work" shall mean the work of authorship, whether in Source or
+      Object form, made available under the License, as indicated by a
+      copyright notice that is included in or attached to the work
+      (an example is provided in the Appendix below).
 
-"Commercial Use" means any Use intended for or directed toward commercial
-advantage or monetary compensation, including internal business use.
+      "Derivative Works" shall mean any work, whether in Source or Object
+      form, that is based on (or derived from) the Work and for which the
+      editorial revisions, annotations, elaborations, or other modifications
+      represent, as a whole, an original work of authorship. For the purposes
+      of this License, Derivative Works shall not include works that remain
+      separable from, or merely link (or bind by name) to the interfaces of,
+      the Work and Derivative Works thereof.
 
-"Noncommercial Use" means any Use that is not Commercial Use.
+      "Contribution" shall mean any work of authorship, including
+      the original version of the Work and any modifications or additions
+      to that Work or Derivative Works thereof, that is intentionally
+      submitted to Licensor for inclusion in the Work by the copyright owner
+      or by an individual or Legal Entity authorized to submit on behalf of
+      the copyright owner. For the purposes of this definition, "submitted"
+      means any form of electronic, verbal, or written communication sent
+      to the Licensor or its representatives, including but not limited to
+      communication on electronic mailing lists, source code control systems,
+      and issue tracking systems that are managed by, or on behalf of, the
+      Licensor for the purpose of discussing and improving the Work, but
+      excluding communication that is conspicuously marked or otherwise
+      designated in writing by the copyright owner as "Not a Contribution."
 
-"Gross Revenue" means all revenue of You and Your Affiliates, as recognized
-under the accounting standard You ordinarily apply (GAAP, IFRS, or national
-equivalent), before any deduction of costs or expenses.
+      "Contributor" shall mean Licensor and any individual or Legal Entity
+      on behalf of whom a Contribution has been received by Licensor and
+      subsequently incorporated within the Work.
 
-"Attributable Revenue" means the portion of Gross Revenue arising from
-products or services that incorporate, are enabled by, or substantially
-depend on the Software. Where the Software is one component among several,
-Attributable Revenue may be apportioned in good faith by a documented,
-consistently applied methodology.
+   2. Grant of Copyright License. Subject to the terms and conditions of
+      this License, each Contributor hereby grants to You a perpetual,
+      worldwide, non-exclusive, no-charge, royalty-free, irrevocable
+      copyright license to reproduce, prepare Derivative Works of,
+      publicly display, publicly perform, sublicense, and distribute the
+      Work and such Derivative Works in Source or Object form.
 
-"Fiscal Year" means Your fiscal year for financial reporting purposes.
+   3. Grant of Patent License. Subject to the terms and conditions of
+      this License, each Contributor hereby grants to You a perpetual,
+      worldwide, non-exclusive, no-charge, royalty-free, irrevocable
+      (except as stated in this section) patent license to make, have made,
+      use, offer to sell, sell, import, and otherwise transfer the Work,
+      where such license applies only to those patent claims licensable
+      by such Contributor that are necessarily infringed by their
+      Contribution(s) alone or by combination of their Contribution(s)
+      with the Work to which such Contribution(s) was submitted. If You
+      institute patent litigation against any entity (including a
+      cross-claim or counterclaim in a lawsuit) alleging that the Work
+      or a Contribution incorporated within the Work constitutes direct
+      or contributory patent infringement, then any patent licenses
+      granted to You under this License for that Work shall terminate
+      as of the date such litigation is filed.
 
---------------------------------------------------------------------------------
-3. ACCEPTANCE
---------------------------------------------------------------------------------
+   4. Redistribution. You may reproduce and distribute copies of the
+      Work or Derivative Works thereof in any medium, with or without
+      modifications, and in Source or Object form, provided that You
+      meet the following conditions:
 
-To receive this license, you must agree to its rules. Those rules are both
-obligations under this agreement and conditions to your license. Do not do
-anything with the Software that triggers a rule you cannot or will not follow.
-Exercising any right granted by this license constitutes acceptance.
+      (a) You must give any other recipients of the Work or
+          Derivative Works a copy of this License; and
 
---------------------------------------------------------------------------------
-4. COPYRIGHT
---------------------------------------------------------------------------------
+      (b) You must cause any modified files to carry prominent notices
+          stating that You changed the files; and
 
-Subject to the conditions of this license, Licensor grants You a worldwide,
-non-exclusive, royalty-bearing-where-applicable license to do everything with
-the Software that would otherwise infringe Licensor's copyright in it.
+      (c) You must retain, in the Source form of any Derivative Works
+          that You distribute, all copyright, patent, trademark, and
+          attribution notices from the Source form of the Work,
+          excluding those notices that do not pertain to any part of
+          the Derivative Works; and
 
---------------------------------------------------------------------------------
-5. PATENT
---------------------------------------------------------------------------------
+      (d) If the Work includes a "NOTICE" text file as part of its
+          distribution, then any Derivative Works that You distribute must
+          include a readable copy of the attribution notices contained
+          within such NOTICE file, excluding those notices that do not
+          pertain to any part of the Derivative Works, in at least one
+          of the following places: within a NOTICE text file distributed
+          as part of the Derivative Works; within the Source form or
+          documentation, if provided along with the Derivative Works; or,
+          within a display generated by the Derivative Works, if and
+          wherever such third-party notices normally appear. The contents
+          of the NOTICE file are for informational purposes only and
+          do not modify the License. You may add Your own attribution
+          notices within Derivative Works that You distribute, alongside
+          or as an addendum to the NOTICE text from the Work, provided
+          that such additional attribution notices cannot be construed
+          as modifying the License.
 
-Subject to the conditions of this license, Licensor grants You a worldwide,
-non-exclusive license, under patents Licensor can license or becomes able to
-license, to make, have made, use, sell, offer for sale, and import the
-Software, solely as permitted by this license.
+      You may add Your own copyright statement to Your modifications and
+      may provide additional or different license terms and conditions
+      for use, reproduction, or distribution of Your modifications, or
+      for any such Derivative Works as a whole, provided Your use,
+      reproduction, and distribution of the Work otherwise complies with
+      the conditions stated in this License.
 
---------------------------------------------------------------------------------
-6. NOTICES
---------------------------------------------------------------------------------
+   5. Submission of Contributions. Unless You explicitly state otherwise,
+      any Contribution intentionally submitted for inclusion in the Work
+      by You to the Licensor shall be under the terms and conditions of
+      this License, without any additional terms or conditions.
+      Notwithstanding the above, nothing herein shall supersede or modify
+      the terms of any separate license agreement you may have executed
+      with Licensor regarding such Contributions.
 
-Ensure that everyone who receives a copy of any part of the Software from You,
-with or without changes, also receives the complete text of this license and
-the copyright and source-code notices at the top of this file. If You modify
-the Software, mark Your modified copies prominently as changed.
+   6. Trademarks. This License does not grant permission to use the trade
+      names, trademarks, service marks, or product names of the Licensor,
+      except as required for reasonable and customary use in describing the
+      origin of the Work and reproducing the content of the NOTICE file.
 
---------------------------------------------------------------------------------
-7. FREE USE
---------------------------------------------------------------------------------
+   7. Disclaimer of Warranty. Unless required by applicable law or
+      agreed to in writing, Licensor provides the Work (and each
+      Contributor provides its Contributions) on an "AS IS" BASIS,
+      WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or
+      implied, including, without limitation, any warranties or conditions
+      of TITLE, NON-INFRINGEMENT, MERCHANTABILITY, or FITNESS FOR A
+      PARTICULAR PURPOSE. You are solely responsible for determining the
+      appropriateness of using or redistributing the Work and assume any
+      risks associated with Your exercise of permissions under this License.
 
-The following Uses are free of any payment obligation:
+   8. Limitation of Liability. In no event and under no legal theory,
+      whether in tort (including negligence), contract, or otherwise,
+      unless required by applicable law (such as deliberate and grossly
+      negligent acts) or agreed to in writing, shall any Contributor be
+      liable to You for damages, including any direct, indirect, special,
+      incidental, or consequential damages of any character arising as a
+      result of this License or out of the use or inability to use the
+      Work (including but not limited to damages for loss of goodwill,
+      work stoppage, computer failure or malfunction, or any and all
+      other commercial damages or losses), even if such Contributor
+      has been advised of the possibility of such damages.
 
-7.1 PERSONAL USE
-    Personal Use for research, experiment, testing for the benefit of public
-    knowledge, personal study, private entertainment, hobby projects, amateur
-    pursuits, or religious observance, without any anticipated commercial
-    application.
+   9. Accepting Warranty or Additional Liability. While redistributing
+      the Work or Derivative Works thereof, You may choose to offer,
+      and charge a fee for, acceptance of support, warranty, indemnity,
+      or other liability obligations and/or rights consistent with this
+      License. However, in accepting such obligations, You may act only
+      on Your own behalf and on Your sole responsibility, not on behalf
+      of any other Contributor, and only if You agree to indemnify,
+      defend, and hold each Contributor harmless for any liability
+      incurred by, or claims asserted against, such Contributor by reason
+      of your accepting any such warranty or additional liability.
 
-7.2 NONCOMMERCIAL ORGANIZATIONS
-    Use by any charitable organization, educational institution, public
-    research organization, public safety or health organization, environmental
-    protection organization, or government institution, regardless of the
-    source of funding or obligations arising from the funding.
+   END OF TERMS AND CONDITIONS
 
-7.3 CONTRIBUTIONS BACK
-    Developing feedback, changes, or additions that You contribute back to
-    Licensor under the terms of a standardized public software license such as
-    the Blue Oak Model License 1.0.0, the Apache License 2.0, the MIT license,
-    or the two-clause BSD license.
+   APPENDIX: How to apply the Apache License to your work.
 
-7.4 SMALL BUSINESS USE
-    Commercial Use during any Fiscal Year in which the aggregate Gross Revenue
-    of You and all Your Affiliates was less than One Million United States
-    Dollars ($1,000,000 USD) in the most recently completed Fiscal Year.
+      To apply the Apache License to your work, attach the following
+      boilerplate notice, with the fields enclosed by brackets "[]"
+      replaced with your own identifying information. (Don't include
+      the brackets!)  The text should be enclosed in the appropriate
+      comment syntax for the file format. We also recommend that a
+      file or class name and description of purpose be included on the
+      same "printed page" as the copyright notice for easier
+      identification within third-party archives.
 
-7.5 EVALUATION
-    Commercial evaluation and trial Use for a single period of up to ninety
-    (90) consecutive days to determine suitability for Your needs. The
-    evaluation period is available once per entity (including Affiliates);
-    continued Commercial Use after it ends is subject to Section 8.
+   Copyright [yyyy] [name of copyright owner]
 
---------------------------------------------------------------------------------
-8. COMMERCIAL USE — REVENUE SHARING
---------------------------------------------------------------------------------
+   Licensed under the Apache License, Version 2.0 (the "License");
+   you may not use this file except in compliance with the License.
+   You may obtain a copy of the License at
 
-For Commercial Use not covered by Section 7:
+       http://www.apache.org/licenses/LICENSE-2.0
 
-8.1 CONTRIBUTION
-    For each Fiscal Year of Commercial Use, You must contribute EITHER:
-    (a) three percent (3%) of Attributable Revenue for that Fiscal Year; OR
-    (b) one half of one percent (0.5%) of Gross Revenue for that Fiscal Year.
-    You elect (a) or (b) in Your first compliance report for that Fiscal Year;
-    the election is binding for that Fiscal Year once made.
-
-8.2 SCHEDULE
-    Contributions are due within ninety (90) days after the end of each Fiscal
-    Year. The first contribution is due after the first Fiscal Year (or part
-    thereof) of Commercial Use following any evaluation period.
-
-8.3 REPORTING
-    With each contribution, submit a compliance report to licensing@gestura.ai
-    stating: the Fiscal Year covered; the election made under 8.1; the revenue
-    figures and calculation methodology used; and contact information for
-    verification. Reports are Confidential Information of You; Licensor will
-    use them only for license administration and will not disclose them except
-    as required by law.
-
-8.4 PAYMENT MECHANISMS
-    - Direct payment to Gestura AI LLC (instructions from licensing@gestura.ai)
-    - GitHub Sponsors: https://github.com/sponsors/gestura-ai
-    - Open Collective: https://opencollective.com/gestura
-
---------------------------------------------------------------------------------
-9. COMMERCIAL LICENSE ALTERNATIVES
---------------------------------------------------------------------------------
-
-These terms are not exclusive. For alternative arrangements:
-
-9.1 ENTERPRISE LICENSE — fixed-fee licenses that replace Section 8:
-    licensing@gestura.ai
-9.2 PARTNER PROGRAM — strategic partners may qualify for royalty-free terms:
-    partnerships@gestura.ai
-9.3 OEM LICENSE — per-unit terms for embedding in hardware products:
-    oem@gestura.ai
-
-A separately executed commercial agreement supersedes this license to the
-extent its terms conflict.
-
---------------------------------------------------------------------------------
-10. TRADEMARKS
---------------------------------------------------------------------------------
-
-This license grants no rights in the trademarks, service marks, trade names,
-or logos of Licensor, including "Gestura", "Haptica", and "Harmony", except
-the minimal use necessary to comply with Section 6.
-
---------------------------------------------------------------------------------
-11. PATENT DEFENSE
---------------------------------------------------------------------------------
-
-If You make any written claim, or initiate or fund any proceeding, alleging
-that the Software (with or without changes, alone or combined with other
-technology) infringes any patent, all licenses granted to You under this
-license terminate immediately as of the date the claim is made.
-
---------------------------------------------------------------------------------
-12. TERMINATION AND CURE
---------------------------------------------------------------------------------
-
-12.1 Any violation of this license's conditions terminates Your license
-     automatically, subject to the cure provisions below.
-12.2 NOTICES CURE: For Your first violation of Section 6, Your license is
-     reinstated retroactively if You take all practical steps to comply
-     within thirty (30) days of learning of the violation.
-12.3 PAYMENT CURE: For late, incomplete, or incorrect contributions or
-     reports under Section 8, Your license is reinstated retroactively if
-     You correct the deficiency in full within sixty (60) days of written
-     notice from Licensor.
-12.4 No cure is available for a violation of Section 11, for repeated
-     violations of the same provision after a prior cure, or for knowing and
-     willful violations.
-12.5 Sections 10, 15, 16, and 17 survive any termination.
-
---------------------------------------------------------------------------------
-13. RELIABILITY
---------------------------------------------------------------------------------
-
-Licensor cannot revoke this license so long as You remain in compliance with
-its terms. Licensor may publish revised or new versions of this license; each
-version is given a distinguishing number. You may continue to Use the Software
-under the terms of the version under which You received it, or, at Your
-option, under any later version Licensor publishes.
-
---------------------------------------------------------------------------------
-14. AUDIT
---------------------------------------------------------------------------------
-
-No more than once in any twelve (12) month period, and on at least thirty (30)
-days' written notice, Licensor may engage an independent third-party auditor,
-bound by confidentiality, to verify Your compliance with Section 8 against
-Your relevant financial records. The audit will be at Licensor's expense,
-except that if it reveals underreporting of more than ten percent (10%) for
-any Fiscal Year, You will bear the reasonable cost of the audit in addition to
-paying the deficiency.
-
---------------------------------------------------------------------------------
-15. NO LIABILITY
---------------------------------------------------------------------------------
-
-AS FAR AS THE LAW ALLOWS, THE SOFTWARE COMES AS IS, WITHOUT ANY WARRANTY OR
-CONDITION, AND LICENSOR WILL NOT BE LIABLE TO ANYONE FOR ANY DAMAGES RELATED
-TO THE SOFTWARE OR THIS LICENSE, UNDER ANY KIND OF LEGAL CLAIM, INCLUDING
-DIRECT, INDIRECT, INCIDENTAL, CONSEQUENTIAL, SPECIAL, OR EXEMPLARY DAMAGES.
-
---------------------------------------------------------------------------------
-16. GOVERNING LAW AND VENUE
---------------------------------------------------------------------------------
-
-This license is governed by the laws of the State of Delaware, United States,
-without regard to conflict-of-law principles. The state and federal courts
-located in Delaware have exclusive jurisdiction over any dispute arising from
-this license, and each party consents to their personal jurisdiction. The
-prevailing party in any such dispute is entitled to reasonable attorneys'
-fees and costs.
-
---------------------------------------------------------------------------------
-17. SEVERABILITY; ENTIRE AGREEMENT
---------------------------------------------------------------------------------
-
-If any provision of this license is held unenforceable, it will be reformed
-to the minimum extent necessary to make it enforceable, and the remaining
-provisions will remain in full effect. This license (together with any
-separately executed commercial agreement under Section 9) is the entire
-agreement between You and Licensor regarding the Software.
-
---------------------------------------------------------------------------------
-18. ATTRIBUTION NOTICES
---------------------------------------------------------------------------------
-
-This software was inspired by the architectural patterns of OpenAI Codex CLI,
-Aider, and Claude Code. No code from these projects has been incorporated.
-These references are documentation only and imply no endorsement or
-affiliation.
-
---------------------------------------------------------------------------------
-19. QUESTIONS
---------------------------------------------------------------------------------
-
-Licensing:    licensing@gestura.ai
-Partnerships: partnerships@gestura.ai
-General:      https://gestura.ai
-
-================================================================================
-END OF LICENSE
-================================================================================
+   Unless required by applicable law or agreed to in writing, software
+   distributed under the License is distributed on an "AS IS" BASIS,
+   WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   See the License for the specific language governing permissions and
+   limitations under the License.
