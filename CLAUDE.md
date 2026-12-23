@@ -143,6 +143,6 @@ Optional runner overrides:
 
 | Variable | Default |
 |----------|---------|
-| `RELEASE_MACOS_RUNNER` | `["macos-14"]` |
+| `RELEASE_MACOS_RUNNER` | `["macos-15"]` |
 | `RELEASE_LINUX_RUNNER` | `["ubuntu-22.04"]` |
 | `RELEASE_WINDOWS_RUNNER` | `["windows-2022"]` |
