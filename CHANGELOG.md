@@ -7,6 +7,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## UnReleased
 
+### Fixed
+
+- CI and release builds use `macos-15` runners; `macos-14` was retired and the macOS job was cancelled every time
+- Update locked crates (rustls, openssl, quinn, h2, url, serde_json and others) for 2026 security advisories
+
 ### Changed
 
 - Clean up env vars that cause agent misbehavior
