@@ -2,9 +2,9 @@ name: CI
 
 on:
   push:
-    branches: ['**']
+    branches: [main, dev]
   pull_request:
-    branches: [main]
+    branches: [main, dev]
   workflow_dispatch:
 
 env:
@@ -20,7 +20,7 @@ jobs:
       matrix:
         include:
           - os: ubuntu-latest
-          - os: macos-14
+          - os: macos-15
             extra_targets: aarch64-apple-darwin,x86_64-apple-darwin
           - os: windows-2022
 
